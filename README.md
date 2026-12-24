@@ -27,13 +27,13 @@ python3 install.py
 
 ### Download from GitHub
 
-Run from the live ISO as root. This command downloads a specific published version of the installer.
+Run from the live ISO as root. This command downloads the current installer from the main branch.
 
 ```sh
-curl -fL --retry 3 -o install.py https://raw.githubusercontent.com/Sinshro/gentoo-install/eb1f107e64177b41339e663bd95519d14cec1986/install.py && python3 install.py
+curl -fLO https://raw.githubusercontent.com/Sinshro/gentoo-install/main/install.py && python3 install.py
 ```
 
-This downloads the single installer file and opens its interactive menu. Pinning the commit gives viewers the same installer even after the project changes. Update the commit ID when you want to publish a newer installer version.
+This downloads the single installer file and opens its interactive menu. The main branch can change as the installer is updated.
 
 The guided install menu tracks incomplete Storage and Accounts settings. Edit sections in any order. The footer explains the highlighted row.
 
