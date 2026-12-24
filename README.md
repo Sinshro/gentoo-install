@@ -1,4 +1,17 @@
-# Guided Gentoo installer
+<p align="center">
+  <img src="assets/logo.png" alt="Gentoo installer logo" width="240">
+</p>
+
+<h1 align="center">gentoo-install</h1>
+
+<p align="center">A practical, customizable guided installer for Gentoo Linux.</p>
+
+<p align="center">
+  <a href="#try-it">Get started</a> ·
+  <a href="#command-line-options">Command-line options</a> ·
+  <a href="#save-and-load-profiles">Profiles</a> ·
+  <a href="TESTING.md">Testing</a>
+</p>
 
 A single Python script for the official Gentoo amd64 minimal LiveCD, based on the [Gentoo Handbook](https://wiki.gentoo.org/wiki/Handbook:Main_Page) and its [AMD64 installation chapters](https://wiki.gentoo.org/wiki/Handbook:AMD64/Full/Installation). This is an independent project.
 
