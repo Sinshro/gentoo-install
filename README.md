@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Gentoo installer logo" width="240">
+  <img src="assets/logo-transparent.png" alt="Gentoo installer logo" width="240">
 </p>
 
 <h1 align="center">gentoo-install</h1>
