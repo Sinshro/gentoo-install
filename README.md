@@ -30,7 +30,7 @@ python3 install.py
 Run from the live ISO as root. This command downloads the current installer from the main branch.
 
 ```sh
-curl -fsSLO https://raw.githubusercontent.com/Sinshro/gentoo-install/main/install.py && python3 install.py
+curl -fsSL https://raw.githubusercontent.com/Sinshro/gentoo-install/main/install.py -o install.py && python3 install.py
 ```
 
 This downloads the single installer file and opens its interactive menu. The main branch can change as the installer is updated.
