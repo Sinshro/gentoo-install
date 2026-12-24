@@ -55,4 +55,4 @@ The script verifies signed Stage 3 files and checks disk identity before writing
 
 ## License
 
-No license has been specified for this repository.
+Licensed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
