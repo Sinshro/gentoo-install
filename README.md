@@ -19,7 +19,7 @@ The video configuration tested in a VM uses amd64 UEFI, OpenRC, GRUB, a prebuilt
 
 ## Try it
 
-Boot the ISO in UEFI mode with Secure Boot disabled. Connect to the internet. Use a disposable VM first. Run these commands as root from a terminal of at least 80×24.
+Boot the ISO in UEFI mode with Secure Boot disabled. Connect to the internet. Run these commands as root from a terminal of at least 80×24.
 
 ```sh
 python3 install.py
