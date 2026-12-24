@@ -1,0 +1,13 @@
+{
+  "disk": "/dev/vda",
+  "hostname": "gentoo",
+  "timezone": "Asia/Amman",
+  "user": "builder",
+  "init": "openrc",
+  "fs": "ext4",
+  "jobs": 4,
+  "swap": 2,
+  "kernel": "gentoo-kernel-bin",
+  "binary": "prefer",
+  "packages": "app-editors/nano sys-process/htop"
+}

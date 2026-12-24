@@ -1,0 +1,11 @@
+{
+  "layout": "free",
+  "disk": "/dev/vda",
+  "efi": "/dev/vda1",
+  "root_gib": 40,
+  "register": "no",
+  "fs": "ext4",
+  "desktop": "i3",
+  "network": "networkmanager",
+  "copy_net": "no"
+}
